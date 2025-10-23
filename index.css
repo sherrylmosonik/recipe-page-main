@@ -1,0 +1,104 @@
+/* *{
+  
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal; 
+}*/
+
+
+
+body {
+   /*  margin: 30px auto;
+    padding: 10px; */
+    background-color: hsl(14, 72%, 75%);
+}
+.parent {
+    width: 400px;
+    margin: 30px auto;
+    background-color: White; 
+    border-radius: 15px;
+    padding: 35px;
+    color: #333;
+}
+.image {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.image img {
+    width: 100%;
+    
+}
+.title h1 {
+
+  font-size: 38px;
+  color: black;
+}
+/* .title p{
+     font-size: 20px;
+  margin-bottom: 24px;
+  color: black;
+} */
+.preparation {
+  background-color: hsl(15, 69%, 79%);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px;
+  line-height:2 rem;
+}
+
+.preparation h4 {
+  font-size: 20px;
+ color:  hsl(332, 51%, 32%);
+}
+
+
+.preparation li {
+  margin-bottom: 6px;
+}
+
+
+h3 {
+  margin-top: 24px;
+  margin-bottom: 10px;
+  color: hsl(14, 45%, 36%);
+}
+
+.ingredients,
+.instructions {
+  margin-bottom: 24px;
+  padding-left: 20px;
+}
+
+.ingredients li,
+.instructions li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.instructions li strong {
+  color: #000;
+}
+.instructions ol li::marker{
+    color: hsl(14, 45%, 36%);
+}
+.ingredients ul li::marker{
+    color:  hsl(14, 45%, 36%);
+}
+.preparation ul li::marker{
+    color:  hsl(14, 45%, 36%);
+}
+/* .attribution a{
+    color: hsl(14, 45%, 36%);
+
+}
+.attribution a:hover{
+    color: hsl(332, 84%, 29%);
+    font-weight: bold;
+    text-decoration: none;
+    
+} */
+p{
+  font-size: 16xp;
+}
